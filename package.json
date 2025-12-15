@@ -1,5 +1,5 @@
 {
-    "name": "@fireflyai/firefly-mcp",
+    "name": "@iflow-mcp/firefly-mcp",
     "version": "1.0.0",
     "description": "Firefly MCP Server",
     "main": "dist/index.js",
@@ -31,10 +31,10 @@
     "license": "MIT",
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/gofireflyio/firefly-mcp.git"
+        "url": "git+https://github.com/iflow-mcp/firefly-mcp.git"
     },
     "bugs": {
-        "url": "https://github.com/gofireflyio/firefly-mcp/issues"
+        "url": "https://github.com/iflow-mcp/firefly-mcp/issues"
     },
     "homepage": "https://firefly.ai",
     "devDependencies": {
